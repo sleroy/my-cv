@@ -1,0 +1,303 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Swiss Market CV - Director of Cloud & Application Modernization
+% Target: CIOs, CTOs, HR Business Partners, Enterprise IT Leadership
+% Focus: Leadership, governance, business outcomes, stakeholder management, transformation programs
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\usepackage[weather]{ifsym}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Color for highlights - Professional red for executive positioning
+\colorlet{awesome}{awesome-red}
+
+% Set section highlighting
+\setbool{acvSectionColorHighlight}{true}
+
+% Social information separator
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\def\changemargin#1#2{\list{}{\rightmargin#2\leftmargin#1}\item[]}
+\let\endchangemargin=\endlist 
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+% NO PHOTO - ATS-friendly, executive positioning
+\position{Director of Cloud \& Application Modernization – Banking \& Enterprise Systems}
+
+\input{common/personal_info.tex}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header
+\makecvheader
+
+% Print the footer
+\makecvfooter
+  {\today}
+  {Sylvain Leroy~~~·~~~Director of Architecture}
+  {\thepage}
+
+%-------------------------------------------------------------------------------
+%	EXECUTIVE PROFILE
+%-------------------------------------------------------------------------------
+\cvsection{Executive Profile}
+\descriptionstyle{
+Strategic technology leader with 17+ years directing cloud transformation and modernization programs for regulated industries across Switzerland and Europe. Proven track record leading multi-million-franc initiatives, managing distributed teams, and driving architectural governance in banking, insurance, and enterprise environments. Currently at AWS delivering \$3M+ ARR in cloud adoption programs across EMEA. Deep expertise in stakeholder management from C-level to audit, with strong focus on risk mitigation, compliance (DORA, GDPR), and business continuity. Founded and scaled successful software modernization company serving 50+ enterprise clients including major Swiss banks and insurers.
+}
+\vspace{0mm}
+
+%-------------------------------------------------------------------------------
+%	LEADERSHIP & TRANSFORMATION HIGHLIGHTS
+%-------------------------------------------------------------------------------
+\cvsection{Leadership \& Transformation Highlights}
+
+\begin{cvitems}
+\item \textbf{Program Leadership:} Directed \$3M+ cloud adoption programs at AWS covering 8 EMEA countries; led 100+ person ERP transformation at Assura; managed enterprise-wide modernization initiatives
+\item \textbf{P\&L Responsibility:} Founded and scaled TOCEA from 0 to 35 employees across 3 locations (Rennes, Paris, Montreal); achieved profitability within 18 months; managed annual budgets exceeding CHF 3M
+\item \textbf{Governance \& Compliance:} Established architecture governance frameworks in regulated environments; ensured DORA, GDPR, and banking compliance; led security and risk assessments
+\item \textbf{Stakeholder Management:} Regular engagement with CIOs, CTOs, risk committees, and audit teams; translated technical strategies into business outcomes; influenced C-level decision-making
+\item \textbf{Team Development:} Built and led technical teams up to 35 people; established architecture review boards; mentored architects and technical leaders; created cross-functional collaboration models
+\item \textbf{Business Transformation:} Delivered modernization programs generating measurable ROI: 60\% deployment complexity reduction, 40\% efficiency gains, zero-downtime migrations for mission-critical systems
+\end{cvitems}
+
+%-------------------------------------------------------------------------------
+%	PROFESSIONAL EXPERIENCE
+%-------------------------------------------------------------------------------
+\clearpage
+\cvsection{Professional Experience}
+
+\begin{cventries}
+
+%---------------------------------------------------------
+\cventry
+{Specialist Solution Architect – Migration \& Application Modernization} % Job title
+{Amazon Web Services (AWS)} % Organization
+{Lausanne, Switzerland} % Location
+{January 2023 - Present} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Strategic Portfolio:} Lead pre-sales architecture for EMEA portfolio spanning 8 countries; drive \$3M+ ARR through enterprise cloud adoption programs; 70\% focus on new customer acquisition, 30\% on existing customer expansion}
+\item {\textbf{Business Development:} Won 3 major cloud migration programs (\$1M+ ARR each) through strategic TCO analysis, risk assessment, and executive stakeholder engagement; reduced customer assessment cycles from weeks to days through automation}
+\item {\textbf{Program Delivery:} Directed implementation of enterprise IoT solution for Swiss maritime customer; managed cross-functional teams including networking, security, and operations; achieved 60\% reduction in operational complexity}
+\item {\textbf{Governance \& Standards:} Developed Well-Architected custom lens framework adopted across AWS organization; established architectural review processes ensuring consistency and compliance; automated governance checks reducing review time by 40\%}
+\item {\textbf{Thought Leadership:} Delivered 2 Twitch technical sessions, 3 public conference talks, and 4 summit presentations; expanded AWS community reach and market presence; created migration guide impacting 100+ global architects}
+\item {\textbf{Credentials:} Achieved 6 AWS professional and specialty certifications in 12 months, demonstrating commitment to continuous learning and technical depth alongside leadership responsibilities}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Product Owner / Solution Architect} % Job title
+{LzLabs GmbH (Mainframe Modernization ISV)} % Organization
+{Zurich, Switzerland} % Location
+{September 2021 - December 2022} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Portfolio Leadership:} Accountable for 3-product portfolio (mainframe IDE, test automation, migration tools); defined strategic roadmap balancing customer needs, technical debt, and innovation}
+\item {\textbf{Team Management:} Led 3-person specialist team plus coordinated work across 60-developer organization; established agile delivery processes and cross-team collaboration frameworks}
+\item {\textbf{Customer Success:} Managed requirements collection, training, and workshops for banking customers; ensured successful adoption of mainframe modernization tools; achieved 90\%+ customer satisfaction}
+\item {\textbf{Business Impact:} Delivered multiple product releases generating incremental revenue; supported 2 major customer mainframe migrations; enabled product expansion into new market segments}
+\item {\textbf{Strategic Planning:} Led product discovery for new mainframe migration offering; conducted market analysis, competitive assessment, and feasibility studies; secured executive approval and funding}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Technical Leader} % Job title
+{Keyteo - Assura (Swiss Health Insurance)} % Organization
+{Lausanne, Switzerland} % Location
+{March 2021 - September 2021} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Program Scale:} Technical leadership for 100+ person ERP transformation program; core business migration from AS400 to Adcubum Syrius affecting entire organization}
+\item {\textbf{Team Leadership:} Led 15-person delivery team including architects, tech leads, developers, and analysts; coordinated across multiple workstreams and dependencies}
+\item {\textbf{Risk Management:} Established comprehensive risk mitigation strategy including parallel run validation, rollback procedures, and business continuity planning; achieved zero-downtime cutover}
+\item {\textbf{Stakeholder Engagement:} Regular reporting to program board, business owners, and IT leadership; managed expectations and communicated technical decisions in business terms}
+\item {\textbf{Quality Assurance:} Implemented quality control framework and best practices; ensured delivery met regulatory requirements and business standards}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Solution Architect} % Job title
+{SALT SA (Swiss Telecommunications)} % Organization
+{Renens, Switzerland} % Location
+{March 2020 - March 2021} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Transformation Program:} Led 12-month payment system modernization program; 6 interconnected systems migration from legacy Spring 2/Java 5 to modern Spring 5/Java 11; strategic integration with Datatrans payment provider}
+\item {\textbf{Resource Management:} Managed 3-person dedicated team plus project manager; coordinated with 30-person IT organization and 15-person nearshore team in France}
+\item {\textbf{Program Planning:} Created multi-year technology roadmap; balanced business priorities with technical constraints; secured stakeholder buy-in for phased approach}
+\item {\textbf{Business Continuity:} Ensured uninterrupted payment processing throughout migration; designed comprehensive testing strategy including automated regression, performance validation, and security assessment}
+\item {\textbf{Knowledge Transfer:} Established documentation standards and knowledge transfer processes; trained development team on modern frameworks and architectural patterns}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Software Modernization Architect} % Job title
+{Mobilière (Swiss Insurance, SAFe Organization)} % Organization
+{Nyon, Switzerland} % Location
+{September 2019 - March 2020} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{SAFe Program:} Operated within 200-person SAFe organization; led modernization initiative for 3 mission-critical JBOSS/JSF applications; strict timeline and budget constraints}
+\item {\textbf{Team Formation:} Built and led greenfield team of 7 people; established agile practices, technical standards, and delivery cadence; achieved team cohesion in complex organizational environment}
+\item {\textbf{Enterprise Alignment:} Regular coordination with enterprise architecture team; ensured compliance with bank-wide standards for security, monitoring, and operations; navigated organizational governance processes}
+\item {\textbf{Delivery Excellence:} Completed complex migration on time and budget despite organizational complexity; achieved zero critical production issues; received excellent feedback from business stakeholders}
+\item {\textbf{Strategic Decision:} Recommended pragmatic lift-and-shift approach over complete rewrite, reducing program duration from 18 to 6 months and minimizing business risk}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Chief Technology Officer} % Job title
+{FAVEEO SA (News Technology Startup)} % Organization
+{Lausanne, Switzerland} % Location
+{August 2018 - August 2019} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Executive Leadership:} Member of executive team reporting to CEO; responsible for all technology strategy, development, and operations; managed technology budget}
+\item {\textbf{Innovation Strategy:} Defined and executed product strategy for AI-powered news platform; balanced innovation with practical delivery; achieved all technology and business objectives}
+\item {\textbf{Platform Development:} Delivered production platform processing 10K+ articles/day with 99.9\% uptime; built entirely on AWS with auto-scaling and multi-AZ resilience}
+\item {\textbf{Vendor Management:} Managed relationships with cloud providers, SaaS vendors, and technology partners; negotiated contracts and ensured service level compliance}
+\item {\textbf{Technical Decisions:} Made strategic technology choices balancing cost, speed-to-market, team capabilities, and scalability; justified decisions to CEO and board}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Software Quality Manager / Architecture Lead} % Job title
+{Azqore SA / Crédit Agricole (Swiss Private Bank)} % Organization
+{Lausanne, Switzerland} % Location
+{December 2017 - August 2018} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Quality Governance:} Established quality framework for all software deliveries across Cobol, Java, and mobile platforms; reported to Principal Architect and enterprise architecture team}
+\item {\textbf{Multi-site Coordination:} Managed quality processes across inshore, nearshore (France), and offshore (Singapore) development; ensured consistent standards and ISO process compliance}
+\item {\textbf{Risk Mitigation:} Led critical production incident response; established monitoring best practices and SLA frameworks; significantly improved system stability and availability}
+\item {\textbf{Compliance:} Contributed to GDPR compliance initiative through system analysis and data governance; worked closely with legal, risk, and audit teams}
+\item {\textbf{Community Building:} Created and led TechLead community within bank; established technical leadership standards and knowledge sharing practices}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Solution Architect, Tech Lead} % Job title
+{Serial SA - Consulting (Multiple Clients)} % Organization
+{Geneva, Switzerland} % Location
+{January 2017 - December 2017} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{HSBC Private Banking:} Architecture team member for bank middleware supporting hundreds of millions in daily transactions; managed offshore teams in India and China; ensured 24/7 operational stability}
+\item {\textbf{GSK/Novartis:} Led modernization of pharmaceutical drug packaging system; direct engagement with upper architecture management; delivered containerization strategy with Docker}
+\item {\textbf{Multi-Project Leadership:} Simultaneously managed 3 projects (2 offsite, 1 onsite) in Scrum/Agile environments; demonstrated ability to context-switch and maintain multiple stakeholder relationships}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Stakeholder and CTO} % Job title
+{METRIXWARE/TOCEA (Software Modernization Company)} % Organization
+{Rennes, Nanterre, France} % Location
+{June 2014 - December 2016} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Executive Leadership:} Technology director for merged 35-person organization with 3 sites (Paris, Rennes, Montreal); managed 4 product lines and 50+ enterprise client relationships}
+\item {\textbf{Business Development:} Created profitable software modernization consulting practice; built company reputation for Software Factory and DevOps expertise; expanded to international markets}
+\item {\textbf{Strategic Programs:} Led major modernization programs for Fortune 500 companies: Fircosoft/Accuity (Swift transfer), SoLocal/Pages Jaunes (C++ search engine), Orange (webmail), INSEE (government applications)}
+\item {\textbf{Advisory Services:} Performed strategic architecture and technology roadmap assessments for government ministries (DGAC, State Council, Economy) and major enterprises (AXA, Canadian Promutuel)}
+\item {\textbf{Product Launch:} Successfully launched DevOps KPI dashboard solution; managed go-to-market strategy, customer pilots, and product-market fit validation}
+\item {\textbf{Merger Integration:} Integrated two companies with different cultures and business models; harmonized processes, unified technology stacks, and retained key talent}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Co-founder and CTO} % Job title
+{TOCEA / Echoes Labs (Software Modernization Startup)} % Organization
+{Rennes, Quebec} % Location
+{March 2011 - June 2014} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Company Formation:} Co-founded and scaled software modernization company from 0 to 20 employees; established operations in France and Montreal; achieved profitability within 18 months}
+\item {\textbf{Innovation Recognition:} Won French Ministry of Industry innovation awards 2 consecutive years (2011, 2012); secured grant funding and investor interest}
+\item {\textbf{P\&L Management:} Managed company budget, pricing strategy, and financial planning; balanced R\&D investment with customer delivery and profitability goals}
+\item {\textbf{Customer Portfolio:} Built portfolio of 50+ active enterprise customers across banking, insurance, government, and industry sectors; achieved 95\%+ customer retention}
+\item {\textbf{Strategic Consulting:} Principal consultant for key accounts; delivered DevOps transformation for SoftAtHome (60 developers, 20 QA); established test automation and CI/CD practices}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Research Engineer} % Job title
+{INRIA/IRISA (French National Research Institute)} % Organization
+{Rennes, France} % Location
+{September 2007 - September 2010} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Research Leadership:} Led 4-person research team (2 PhD students, 2 engineers) developing novel static analysis technology for web application security}
+\item {\textbf{Innovation:} Main developer of breakthrough technology for automated detection of quality, reliability, and security issues; laid foundation for future commercial products}
+\end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	EDUCATION & CERTIFICATIONS
+%-------------------------------------------------------------------------------
+\clearpage
+\input{common/education.tex}
+
+%-------------------------------------------------------------------------------
+%	PROFESSIONAL CREDENTIALS
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\cvsection{Professional Credentials \& Recognition}
+
+\begin{cvitems}
+\item \textbf{Leadership Training:} Agile/Scrum, SAFe, OKR/KPI management frameworks
+\item \textbf{Quality Standards:} ISO 9126, ISO 25000, CMMI, Balanced Scorecard methodologies
+\item \textbf{Languages:} French (native), English (C1 - full professional proficiency), German (A2), Russian (A1)
+\end{cvitems}
+
+%-------------------------------------------------------------------------------
+%	AWARDS & INNOVATION
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\cvsection{Awards \& Innovation Recognition}
+
+\begin{cvhonors}
+\cvhonor
+{Finalist} % Award
+{French Ministry of Industry Innovation Award (Créadev)} % Event
+{Paris, France} % Location
+{2013} % Date
+
+\cvhonor
+{Finalist} % Award
+{French Ministry of Industry Innovation Award (Emergence)} % Event
+{Paris, France} % Location
+{2012} % Date
+
+\cvhonor
+{Laureate} % Award
+{Phar Fund for Innovation} % Event
+{Rennes, France} % Location
+{2011} % Date
+\end{cvhonors}
+
+%-------------------------------------------------------------------------------
+\end{document}

@@ -1,0 +1,247 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Swiss Market CV - CTO / Principal Architect for Startups & Scale-ups
+% Target: Startup founders, Scale-up CEOs, Boards, Investors, Innovation-driven companies
+% Focus: Founder experience, pragmatic decisions, team building, business impact, hands-on leadership
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\usepackage[weather]{ifsym}
+
+% Configure page margins - slightly tighter for 2-page maximum
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Color for highlights - Dynamic red for startup energy
+\colorlet{awesome}{awesome-red}
+
+% Set section highlighting
+\setbool{acvSectionColorHighlight}{true}
+
+% Social information separator
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\def\changemargin#1#2{\list{}{\rightmargin#2\leftmargin#1}\item[]}
+\let\endchangemargin=\endlist 
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+% NO PHOTO - Modern, ATS-friendly
+\position{CTO / Principal Architect – Software, Cloud \& Scale-Up Transformation}
+
+\input{common/personal_info.tex}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header
+\makecvheader
+
+% Print the footer
+\makecvfooter
+  {\today}
+  {Sylvain Leroy~~~·~~~CTO}
+  {\thepage}
+
+%-------------------------------------------------------------------------------
+%	FOUNDER / CTO EXECUTIVE SUMMARY
+%-------------------------------------------------------------------------------
+\cvsection{What I Do}
+\descriptionstyle{
+I build and scale technology organizations that deliver business value. Founded and grew TOCEA from 0 to 35 people across 3 countries, winning innovation awards and serving 50+ enterprise clients. Currently at AWS helping companies migrate complex legacy systems to cloud—the same challenges I've solved as CTO, architect, and founder. I make pragmatic technology choices that balance speed, cost, and quality. I've rescued failing projects, modernized 20-year-old systems, and built teams that ship. Equally comfortable writing code, designing architecture, or presenting to boards. Based in Switzerland, working with startups to enterprises across Europe.
+}
+\vspace{0mm}
+
+%-------------------------------------------------------------------------------
+%	WHAT I DO BEST
+%-------------------------------------------------------------------------------
+\cvsection{Core Strengths}
+
+\begin{cvitems}
+\item \textbf{0-to-1 \& Scale:} Founded software company from scratch to 35 people and profitability; built distributed teams across Rennes, Paris, and Montreal; know what it takes to go from idea to revenue
+\item \textbf{Legacy Rescue \& Modernization:} Spent 15+ years migrating mainframes, modernizing Java monoliths, and rescuing failing projects; turned around troubled initiatives at banks, insurances, and startups
+\item \textbf{Pragmatic Technology Choices:} Choose technologies based on team skills, time-to-market, and business constraints—not hype; built production systems with Java/Spring, Node.js, Python, AWS, and GCP
+\item \textbf{Hands-On Leadership:} Write code, review architecture, debug production issues, and lead teams; 6 AWS certifications in 12 months while working full-time proves I stay technical
+\item \textbf{Cloud \& AI:} Deep AWS and GCP experience; built AI-powered news platform processing 10K articles/day; integrated ML into production systems before it was trendy
+\item \textbf{Team Building:} Recruited, trained, and retained engineering teams; established engineering culture, best practices, and delivery processes that scale
+\end{cvitems}
+
+%-------------------------------------------------------------------------------
+%	PROFESSIONAL EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Experience}
+
+\begin{cventries}
+
+%---------------------------------------------------------
+\cventry
+{Specialist Solution Architect – Migration \& Modernization} % Job title
+{Amazon Web Services (AWS)} % Organization
+{Lausanne, Switzerland} % Location
+{January 2023 - Present} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{What I Do:} Help companies move from GCP to AWS and modernize legacy systems—the same problems I've solved as CTO; closed 3 deals worth \$1M+ each through technical credibility and pragmatic migration strategies}
+\item {\textbf{Real-World Solutions:} Built IoT edge system for maritime customer with spotty connectivity (think remote ships)—architected for offline-first, local processing, and auto-recovery; reduced their deployment complexity by 60\%}
+\item {\textbf{Scale:} Handle EMEA portfolio covering 8 countries; balance pre-sales, existing customers, and thought leadership (Twitch sessions, conference talks, technical guides)}
+\item {\textbf{Staying Sharp:} Earned 6 AWS certifications including Solutions Architect Pro and DevOps Pro in 12 months—staying hands-on technical while doing business development}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Product Owner / Solution Architect} % Job title
+{LzLabs GmbH (Mainframe Modernization ISV)} % Organization
+{Zurich, Switzerland} % Location
+{September 2021 - December 2022} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Product Leadership:} Owned 3 products (IDE, test automation, migration tool) in 60-person dev organization; balanced customer needs with technical reality}
+\item {\textbf{Customer First:} Worked directly with banks migrating off mainframes—requirements, training, workshops; learned what actually works vs. what sounds good in theory}
+\item {\textbf{Hands-On:} Designed Eclipse-based IDE with Spring Boot backend; made architectural decisions on parser technology, API design, and deployment strategy}
+\item {\textbf{Business Impact:} Shipped multiple releases, supported 2 major customer migrations, launched new product line}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Chief Technology Officer} % Job title
+{FAVEEO SA (News Technology Startup)} % Organization
+{Lausanne, Switzerland} % Location
+{August 2018 - August 2019} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{The Challenge:} Build AI-powered platform to predict viral news articles and auto-generate video content—ambitious product with tight timeline and limited budget}
+\item {\textbf{What I Built:} Event-driven architecture processing 10K+ articles/day with ML pipeline (DeepLearning4j); Vue.js frontend, Java/Spring Boot backend, MongoDB, Elasticsearch, RabbitMQ; entirely on AWS with auto-scaling}
+\item {\textbf{Technology Choices:} Picked technologies I could ship fast with small team: Spring Boot (known quantity), Vue.js (simpler than React for our needs), MongoDB (flexible schema for rapid iteration)}
+\item {\textbf{Business Outcome:} Launched production platform (essentials.news), achieved 99.9\% uptime, demonstrated viable product for investors; met all technology and business objectives}
+\item {\textbf{What I Learned:} Small teams need boring technology and clear priorities; spent time on core value (AI prediction) rather than perfect infrastructure}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Technical Leader / Solution Architect} % Job title
+{Multiple Swiss Companies (Consulting)} % Organization
+{Switzerland} % Location
+{September 2019 - September 2021} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Assura (Health Insurance):} Tech lead for 100-person ERP migration from AS400; 15-person team; mission-critical system with zero-downtime requirement; delivered on time without major issues}
+\item {\textbf{SALT (Telecom):} Modernized payment system (Spring 2/Java 5 → Spring 5/Java 11); 6 interconnected systems; 3-person team; had to reverse-engineer undocumented legacy code and ship in 12 months—delivered}
+\item {\textbf{Mobilière (Insurance):} Modernized 3 JBOSS/JSF apps under tight deadline; pragmatic decision: lift-and-shift with targeted refactoring instead of rewrite; cut timeline from 18 to 6 months}
+\item {\textbf{Pattern:} Consistently delivered complex migrations on time by making pragmatic architectural choices and managing scope aggressively}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Stakeholder \& CTO} % Job title
+{METRIXWARE/TOCEA (Software Modernization Company)} % Organization
+{Rennes, Paris, Montreal} % Location
+{June 2014 - December 2016} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Scale \& Growth:} CTO for merged 35-person organization across 3 locations; managed 4 product lines and 50+ enterprise clients (banks, insurances, government)}
+\item {\textbf{Major Programs:} Led modernization of Swift transfer system (Fircosoft), C++ search engine (Pages Jaunes/SoLocal), Orange webmail, government systems (INSEE)}
+\item {\textbf{Business Development:} Built profitable software modernization practice; established company reputation for DevOps and Software Factory expertise}
+\item {\textbf{Advisory:} Performed architecture assessments for major organizations: AXA, French government ministries, Canadian insurance; translated technical reality to executive decisions}
+\item {\textbf{Product Launch:} Successfully launched DevOps KPI dashboard—go-to-market, pilots, product-market fit}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Co-founder \& CTO} % Job title
+{TOCEA / Echoes Labs (Software Modernization Startup)} % Organization
+{Rennes, Quebec} % Location
+{March 2011 - June 2014} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Founded \& Scaled:} Co-founded company from 0 to 20 employees; established operations in France and Montreal; achieved profitability in 18 months}
+\item {\textbf{Recognition:} Won French Ministry of Industry innovation awards 2 years running (2011, 2012); validated technology and business model}
+\item {\textbf{Product Development:} Architect and main developer for code quality platform competing with SonarQube; built using Eclipse Modeling Framework and proprietary static analysis}
+\item {\textbf{Customer Success:} Grew to 50+ active enterprise customers; 95\%+ retention; direct consulting for key accounts including SoftAtHome (60 devs, 20 QA)}
+\item {\textbf{What I Learned:} How to build and sell B2B software; importance of product-market fit; balance between custom consulting and scalable products}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Research Engineer} % Job title
+{INRIA/IRISA (French National Research Institute)} % Organization
+{Rennes, France} % Location
+{September 2007 - September 2010} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Foundation:} Led 4-person team developing novel static analysis for web security; main developer; laid groundwork for future commercial products}
+\item {\textbf{Technical Depth:} Built deep expertise in compilers, static analysis, and code quality—skills that differentiate my approach to architecture}
+\end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	TECHNICAL & CLOUD EXPERTISE (COMPACT)
+%-------------------------------------------------------------------------------
+\clearpage
+\cvsection{Technical \& Cloud Expertise}
+
+\begin{cvskills}
+\cvskill
+{Cloud Platforms} % Category
+{AWS (6 certifications including SA Pro, DevOps Pro), GCP (Professional DevOps Engineer), Terraform} % Skills
+
+\cvskill
+{Languages \& Frameworks} % Category
+{Java/Spring Boot (primary), Node.js/Express, Python, TypeScript, Vue.js, Angular; pragmatic polyglot} % Skills
+
+\cvskill
+{Architecture Patterns} % Category
+{Microservices, event-driven, hexagonal/clean architecture, domain-driven design; choose based on context} % Skills
+
+\cvskill
+{Data \& ML} % Category
+{PostgreSQL, MongoDB, Elasticsearch, Redis; DeepLearning4j, basic ML ops; enough to be dangerous} % Skills
+
+\cvskill
+{Modernization} % Category
+{Mainframe (COBOL, JCL), legacy Java, monolith decomposition, strangler fig pattern} % Skills
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%	EDUCATION & CERTIFICATIONS (COMPACT)
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\input{common/education.tex}
+
+%-------------------------------------------------------------------------------
+%	ADVISORY & COMMUNITY
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\cvsection{Advisory \& Community}
+
+\begin{cvitems}
+\item \textbf{Technical Speaking:} AWS Twitch sessions (2), conference talks (3), summit presentations (4); enjoy explaining complex topics clearly
+\item \textbf{Awards:} French Ministry of Industry Innovation Awards (Finalist 2013, 2012; Laureate 2011); Phar Fund Innovation
+\item \textbf{Open to:} Fractional CTO roles, advisory positions, scale-up technical leadership; particularly interested in companies tackling complex legacy/modernization challenges
+\end{cvitems}
+
+%-------------------------------------------------------------------------------
+%	WHAT I'M LOOKING FOR
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\cvsection{What I'm Looking For}
+
+\descriptionstyle{
+Companies at inflection points: Series A/B startups needing technical leadership, scale-ups wrestling with legacy technical debt, enterprises spinning out innovation units. I'm particularly interested in roles where my modernization expertise adds unique value—whether that's rescuing a troubled migration, scaling a team from 5 to 50, or making the build-vs-buy decisions that determine success. I work well with founders and CEOs who value pragmatic technology choices over resume-driven development. Based in Switzerland, open to remote-first companies in Europe, occasional travel for strategic projects.
+}
+
+%-------------------------------------------------------------------------------
+\end{document}

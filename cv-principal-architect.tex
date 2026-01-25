@@ -1,0 +1,329 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Swiss Market CV - Principal Cloud & Modernization Architect
+% Target: Principal/Lead Architects, Senior Engineering Managers, Large enterprises and banks
+% Focus: Technical credibility, architecture decisions, resilience, modernization
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\usepackage[weather]{ifsym}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Color for highlights - Professional red for banking/enterprise
+\colorlet{awesome}{awesome-red}
+
+% Set section highlighting
+\setbool{acvSectionColorHighlight}{true}
+
+% Social information separator
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\def\changemargin#1#2{\list{}{\rightmargin#2\leftmargin#1}\item[]}
+\let\endchangemargin=\endlist 
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+% NO PHOTO - ATS-friendly for Swiss banking sector
+\position{Principal Cloud \& Application Modernization Architect – Banking \& Regulated Systems}
+
+\input{common/personal_info.tex}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header with above personal information
+\makecvheader
+
+% Print the footer
+\makecvfooter
+  {\today}
+  {Sylvain Leroy~~~·~~~Principal Architect CV}
+  {\thepage}
+
+%-------------------------------------------------------------------------------
+%	EXECUTIVE SUMMARY
+%-------------------------------------------------------------------------------
+\cvsection{Executive Summary}
+\descriptionstyle{
+Senior architect with 17+ years delivering mission-critical cloud migration and modernization programs for regulated industries. Proven expertise in legacy-to-cloud transformations, disaster recovery design, and architectural decision-making at scale. Currently driving \$1M+ ARR cloud adoption programs across EMEA at AWS, with deep experience in banking, insurance, and mainframe modernization. Holds AWS Solutions Architect Professional, DevOps Professional, and 6 AWS certifications demonstrating hands-on technical depth alongside architectural leadership.
+}
+\vspace{0mm}
+
+%-------------------------------------------------------------------------------
+%	CORE EXPERTISE
+%-------------------------------------------------------------------------------
+\cvsection{Core Architecture Expertise}
+
+\begin{cvskills}
+\cvskill
+{Cloud Architecture} % Category
+{Multi-cloud strategy (AWS, GCP), Landing zones, Well-Architected Framework, TCO optimization} % Skills
+
+\cvskill
+{Modernization \& Migration} % Category
+{Mainframe to cloud, Legacy Java/Spring modernization, Rehost/Replatform/Refactor strategies} % Skills
+
+\cvskill
+{Resilience \& Compliance} % Category
+{DR/HA design, DORA principles, Banking regulations, Security architecture, Data sovereignty} % Skills
+
+\cvskill
+{Enterprise Integration} % Category
+{Event-driven architecture, Microservices, API strategy, Messaging (MQ, RabbitMQ, Pub/Sub)} % Skills
+
+\cvskill
+{Decision-Making at Scale} % Category
+{Architecture trade-offs, Risk assessment, Technical debt management, Constraint analysis} % Skills
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%	PROFESSIONAL EXPERIENCE
+%-------------------------------------------------------------------------------
+\clearpage
+\cvsection{Professional Experience}
+
+\begin{cventries}
+
+%---------------------------------------------------------
+\cventry
+{Specialist Solution Architect – Migration \& Application Modernization} % Job title
+{Amazon Web Services (AWS)} % Organization
+{Lausanne, Switzerland} % Location
+{January 2023 - Present} % Date(s)
+{
+\begin{cvitems} % Description(s)
+\item {\textbf{Scale:} Pre-sales architect for EMEA portfolio covering 8 countries, 70\% new customer acquisition, 30\% expansion}
+\item {\textbf{Architecture Decision:} Designed GCP-to-AWS migration strategies for 3 enterprise customers (\$1M+ ARR each), evaluating compute, storage, networking, and data sovereignty constraints; recommended hybrid landing zone approach with phased migration to minimize business risk}
+\item {\textbf{Resilience Design:} Architected AWS IoT Greengrass v2 edge solution for Swiss maritime customer operating in low-connectivity environments; implemented local data processing, offline-first architecture, and automated failover mechanisms reducing deployment complexity by 60\%}
+\item {\textbf{Performance Architecture:} Engineered sub-second latency streaming platform for satellite data processing using Lambda, DynamoDB Streams, and Kinesis Data Streams; designed for 10K events/sec with automatic scaling and global replication}
+\item {\textbf{Technical Influence:} Created Firebase-to-AWS migration guide adopted by 100+ Solution Architects globally; documented architectural patterns, cost considerations, and risk mitigation strategies}
+\item {\textbf{Automation \& Efficiency:} Developed TCO calculation tool automating GCP billing analysis using Python and AWS Cost Explorer API, reducing migration assessment cycles from 2 weeks to 4 hours}
+\item {\textbf{Governance Innovation:} Built GenAI-powered Well-Architected custom lens generator using Bedrock and Claude, enabling rapid creation of industry-specific architectural reviews (banking, insurance, healthcare)}
+\item {\textbf{Technical Depth:} Achieved 6 AWS certifications in 12 months (Solutions Architect Pro, DevOps Pro, SysOps, Database Specialty) demonstrating hands-on expertise across compute, networking, security, and data domains}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Product Owner / Solution Architect} % Job title
+{LzLabs GmbH} % Organization
+{Zurich, Switzerland} % Location
+{September 2021 - December 2022} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Context:} ISV specialized in mainframe modernization; 60+ developers; multi-product portfolio (IDE, test automation, migration tools)}
+\item {\textbf{Architecture Responsibility:} Led architectural evolution of 3 mainframe modernization products; defined technical roadmap balancing innovation with backward compatibility for banking customers}
+\item {\textbf{Mainframe to Cloud:} Architected migration approach for 2 enterprise customers moving COBOL/JCL workloads to cloud; designed containerization strategy, data migration pipeline, and rollback procedures}
+\item {\textbf{Decision Trade-offs:} Evaluated build vs. buy for COBOL parser technology; recommended hybrid approach using ANTLR for new components while maintaining proprietary engine for critical paths, reducing development time by 40\% while preserving IP}
+\item {\textbf{Product Architecture:} Designed Eclipse-based Workbench IDE with SWT, integrated with Spring Boot backend; established plugin architecture enabling customer-specific extensions without core modifications}
+\item {\textbf{Team Leadership:} Managed 3-person specialist team; established architecture review process, technical decision documentation, and knowledge transfer protocols}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Technical Leader} % Job title
+{Keyteo - Assura (Swiss Health Insurance)} % Organization
+{Lausanne, Switzerland} % Location
+{March 2021 - September 2021} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Scale \& Complexity:} 100+ person program; core ERP migration AS400 to Adcubum Syrius; 15-person delivery team}
+\item {\textbf{Architecture Decisions:} Designed integration layer between legacy AS400 and new Syrius platform using TIBCO; defined message formats, error handling, and transaction boundaries}
+\item {\textbf{Technical Risk Management:} Established rollback procedures, data consistency checks, and parallel-run validation; zero downtime during cutover}
+\item {\textbf{Quality Architecture:} Implemented automated testing strategy covering integration points, data transformation, and business logic; achieved 85\% test coverage}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Solution Architect} % Job title
+{SALT SA (Swiss Telecom)} % Organization
+{Renens, Switzerland} % Location
+{March 2020 - March 2021} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Modernization Challenge:} Payment system modernization: 4 backends + 2 UIs from Spring 2/Java 5 to Spring 5/Java 11; 5 interconnected systems including Datatrans payment gateway}
+\item {\textbf{Architecture Strategy:} Designed Hexagonal Architecture migration path preserving business logic while replacing infrastructure; established domain boundaries and anti-corruption layers}
+\item {\textbf{Technology Decisions:} Selected Spring Boot over Jakarta EE for faster startup and reduced complexity; evaluated microservices vs. modular monolith, chose modular monolith with clear module boundaries for 3-person team constraints}
+\item {\textbf{Reverse Engineering:} Documented undocumented legacy system through code analysis, database schema investigation, and transaction tracing; created comprehensive architecture documentation enabling confident refactoring}
+\item {\textbf{Risk Mitigation:} Established parallel testing environment, automated regression suite with Selenium/Cucumber, and gradual rollout strategy}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Software Modernization Architect} % Job title
+{Mobilière (Swiss Insurance)} % Organization
+{Nyon, Switzerland} % Location
+{September 2019 - March 2020} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Context:} Time-constrained modernization in SAFe organization (200 people); 3 legacy JBOSS/JSF applications to JBOSS 7.2; greenfield team of 7}
+\item {\textbf{Constraint Analysis:} Balanced speed requirements against technical debt; recommended lift-and-shift with targeted refactoring over complete rewrite, reducing timeline from 18 to 6 months}
+\item {\textbf{Dependency Resolution:} Managed complex dependency tree: JBOSS 6.4→7.2, Java 6→11, Spring upgrade, Hibernate upgrade, Drools upgrade; sequenced migration to minimize breaking changes}
+\item {\textbf{Architectural Validation:} Established regular architecture reviews with enterprise architecture team; ensured alignment with bank-wide standards for security, monitoring, and operations}
+\item {\textbf{Delivery:} Completed migration on time and budget; received excellent stakeholder feedback; zero critical issues in production}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Chief Technology Officer} % Job title
+{FAVEEO SA} % Organization
+{Lausanne, Switzerland} % Location
+{August 2018 - August 2019} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Innovation Architecture:} Designed and implemented AI-powered news prediction platform processing 10K+ articles/day; architected using event-driven pattern with RabbitMQ, achieving 99.9\% uptime}
+\item {\textbf{Cloud-Native Design:} Built entirely on AWS (S3, EC2, Lambda, RDS); implemented auto-scaling, multi-AZ deployment, and automated backups}
+\item {\textbf{ML Architecture:} Integrated DeepLearning4j for NLP; designed model training pipeline with automated retraining based on prediction accuracy metrics}
+\item {\textbf{Technical Stack Decisions:} Selected Java/Spring Boot for backend, Vue.js for frontend, MongoDB for flexible schema, Elasticsearch for full-text search; justified each choice based on team skills, scalability needs, and time-to-market}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Software Quality Manager / Modernization Architect} % Job title
+{Azqore SA / Crédit Agricole (Private Bank)} % Organization
+{Lausanne, Switzerland} % Location
+{December 2017 - August 2018} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Context:} Banking environment with dual cultures (IBMz mainframe + digital IT); inshore/nearshore/offshore development; strict ISO processes}
+\item {\textbf{Architecture Integration:} Designed integration between COBOL middleware and digital ecosystem; resolved impedance mismatch between mainframe transactions and modern APIs}
+\item {\textbf{Critical System Architecture:} Intervened as Solution Architect on production incidents; implemented circuit breakers, bulkheads, and improved monitoring to prevent cascading failures}
+\item {\textbf{Governance:} Established application monitoring best practices using Dynatrace, ManageEngine AppManager; defined SLIs, SLOs, and alerting thresholds}
+\item {\textbf{Security \& Compliance:} Contributed to GDPR compliance through system reverse engineering, data flow mapping, and PII identification}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Solution Architect, Tech Lead} % Job title
+{Serial SA (Consulting)} % Organization
+{Geneva, Switzerland} % Location
+{January 2017 - December 2017} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{HSBC Private Banking:} Architecture team member for bank middleware; designed RESTful APIs, SOAP services, MQ integration; offshore coordination with India and China teams}
+\item {\textbf{GSK/Novartis:} Modernization of drug packaging system; worked directly with upper architecture management; containerized legacy system using Docker, automated deployment with Jenkins}
+\item {\textbf{Performance Architecture:} Conducted performance testing with JMeter and Gatling; identified bottlenecks in database queries, API calls, and caching; improved response times by 60\%}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Stakeholder and CTO} % Job title
+{METRIXWARE/TOCEA} % Organization
+{Rennes, Nanterre, France} % Location
+{June 2014 - December 2016} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Scale:} Technology director for 4 product lines (mainframe, software factory, DevOps, legacy migration); 35-person organization across 3 sites; 50+ enterprise customers}
+\item {\textbf{Modernization Programs:} Led architecture for major programs: Swift transfer product (Fircosoft), C++ indexation engine (SoLocal/Pages Jaunes), logistic product (SIGMA), webmail (Orange)}
+\item {\textbf{Assessment Expertise:} Performed architecture and technology roadmap assessments for government agencies (DGAC, State Council, Economy Ministry) and enterprises (AXA, Canadian Promutuel)}
+\item {\textbf{Mainframe Integration:} Acquired deep expertise in IBMz/IBMi challenges and integration with digital ecosystems; designed integration patterns used across customer base}
+\item {\textbf{DevOps Architecture:} Launched KPI/DevOps dashboard solution tracking DevOps initiative ROI; implemented metrics collection, visualization, and trend analysis}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Co-founder and CTO} % Job title
+{TOCEA / Echoes Labs} % Organization
+{Rennes, Quebec} % Location
+{March 2011 - June 2014} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Company Building:} Co-founded software modernization company; grew from 0 to 20 employees; established Montreal branch}
+\item {\textbf{Innovation:} Won French Ministry of Industry innovation awards (2011, 2012) for source-to-source refactoring technology}
+\item {\textbf{Product Architecture:} Architect and main developer for code quality analysis platform competing with SonarQube; built using Eclipse Modeling Framework and proprietary static analysis engine}
+\item {\textbf{Enterprise Consulting:} DevOps coach for SoftAtHome (60 developers, 20 QA); modernized software factory and build system; established test automation practices}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Research Engineer} % Job title
+{INRIA/IRISA (SERENITEC Project)} % Organization
+{Rennes, France} % Location
+{September 2007 - September 2010} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Research:} Main developer of novel static analysis technology for detecting quality, reliability, and security issues in web applications}
+\item {\textbf{Technical Leadership:} Led research team (2 PhD students, 2 engineers); developed C/C++ and Java code analysis tools}
+\end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	EDUCATION & CERTIFICATIONS
+%-------------------------------------------------------------------------------
+\clearpage
+\input{common/education.tex}
+
+%-------------------------------------------------------------------------------
+%	TECHNICAL PUBLICATIONS & TALKS (OPTIONAL)
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\cvsection{Thought Leadership}
+
+\begin{cvhonors}
+\cvhonor
+{AWS Twitch Sessions} % Type
+{2 technical deep-dives on migration patterns and modernization strategies} % Description
+{AWS} % Organization
+{2023-2024} % Date
+
+\cvhonor
+{Conference Speaker} % Type
+{3 public talks + 4 summit presentations on cloud architecture and modernization} % Description
+{AWS, Tech Communities} % Organization
+{2023-2024} % Date
+
+\cvhonor
+{Technical Guide} % Type
+{Firebase-to-AWS Migration Guide (100+ SA impact)} % Description
+{AWS Internal} % Organization
+{2023} % Date
+\end{cvhonors}
+
+%-------------------------------------------------------------------------------
+%	INNOVATION AWARDS
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\cvsection{Awards \& Recognition}
+
+\begin{cvhonors}
+\cvhonor
+{Finalist} % Award
+{French Ministry of Industry Innovation Award (Créadev)} % Event
+{Paris, France} % Location
+{2013} % Date
+
+\cvhonor
+{Finalist} % Award
+{French Ministry of Industry Innovation Award (Emergence)} % Event
+{Paris, France} % Location
+{2012} % Date
+
+\cvhonor
+{Laureate} % Award
+{Phar Fund for Innovation} % Event
+{Rennes, France} % Location
+{2011} % Date
+\end{cvhonors}
+
+%-------------------------------------------------------------------------------
+\end{document}
