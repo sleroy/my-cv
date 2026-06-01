@@ -33,14 +33,23 @@ cto:
 	xelatex cv-cto-fractional.tex
 	@echo "✓ Generated: cv-cto-fractional.pdf"
 
-# Build all 3 Swiss market variants
-all-swiss: principal director cto
+# CV #4: Lecturer / Academic
+# Target: Business schools, universities, training institutes
+lecturer:
+	@echo "Building CV #4: Lecturer in Business Analytics, AI & IS..."
+	rm -f *.aux *.log *.out
+	xelatex cv-lecturer-academic.tex
+	@echo "✓ Generated: cv-lecturer-academic.pdf"
+
+# Build all 4 Swiss market variants
+all-swiss: principal director cto lecturer
 	@echo ""
 	@echo "=========================================="
-	@echo "All 3 Swiss market CVs generated:"
+	@echo "All 4 Swiss market CVs generated:"
 	@echo "  1. cv-principal-architect.pdf"
 	@echo "  2. cv-director-architecture.pdf"
 	@echo "  3. cv-cto-fractional.pdf"
+	@echo "  4. cv-lecturer-academic.pdf"
 	@echo "=========================================="
 
 #-------------------------------------------------------------------------------
@@ -106,10 +115,11 @@ help:
 	@echo "=========================================="
 	@echo ""
 	@echo "RECOMMENDED TARGETS:"
-	@echo "  make all-swiss    - Build all 3 Swiss market CV variants (default)"
+	@echo "  make all-swiss    - Build all 4 Swiss market CV variants (default)"
 	@echo "  make principal    - Build CV #1: Principal Architect"
 	@echo "  make director     - Build CV #2: Director of Architecture"
 	@echo "  make cto          - Build CV #3: CTO/Fractional CTO"
+	@echo "  make lecturer     - Build CV #4: Lecturer / Academic"
 	@echo ""
 	@echo "LEGACY TARGETS:"
 	@echo "  make final        - Build PlushCV final version"
@@ -124,4 +134,4 @@ help:
 	@echo "See README.md for CV strategy details"
 	@echo ""
 
-.PHONY: default principal director cto all-swiss final plushcv improved all-legacy all legacy clean help
+.PHONY: default principal director cto lecturer all-swiss final plushcv improved all-legacy all legacy clean help

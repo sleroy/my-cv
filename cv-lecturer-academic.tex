@@ -1,0 +1,319 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Swiss Market CV - Lecturer in Business Analytics, AI & Information Systems
+% Target: Business schools, universities, training institutes
+% Focus: Teaching experience, industry credibility, AI/analytics expertise, research foundation
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\usepackage[weather]{ifsym}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Color for highlights - Professional blue for academic positioning
+\colorlet{awesome}{awesome-darknight}
+
+% Set section highlighting
+\setbool{acvSectionColorHighlight}{true}
+
+% Social information separator
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\def\changemargin#1#2{\list{}{\rightmargin#2\leftmargin#1}\item[]}
+\let\endchangemargin=\endlist 
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+% NO PHOTO - ATS-friendly
+\position{Lecturer in Business Analytics, Artificial Intelligence \& Information Systems}
+
+\input{common/personal_info.tex}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header
+\makecvheader
+
+% Print the footer
+\makecvfooter
+  {\today}
+  {Sylvain Leroy~~~·~~~Lecturer CV}
+  {\thepage}
+
+%-------------------------------------------------------------------------------
+%	ACADEMIC & PROFESSIONAL PROFILE
+%-------------------------------------------------------------------------------
+\cvsection{Academic \& Professional Profile}
+\descriptionstyle{
+Senior technology professional with 17+ years bridging industry practice and applied teaching across Software Engineering, Cloud Computing, and Artificial Intelligence. Currently Specialist Solution Architect at AWS Switzerland, delivering monthly AWS Immersion Days on AI/ML (Amazon SageMaker, Amazon Bedrock, Agentic AI) and cloud migration to enterprise audiences across EMEA. Part-time professional trainer at PLB Consultant (Paris, 2021--2024) on Java ecosystem technologies. Former INRIA/IRISA research engineer with a Master's in Performance \& Micro-Architecture. Founded award-winning software modernization company (50+ enterprise clients, French Ministry of Industry innovation awards). Holds 9 cloud certifications (AWS, GCP). Based in Switzerland, available on-site in Vaud.
+}
+\vspace{0mm}
+
+%-------------------------------------------------------------------------------
+%	TEACHING, TRAINING & ENABLEMENT EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Teaching, Training \& Enablement Experience}
+
+\begin{cventries}
+
+%---------------------------------------------------------
+\cventry
+{AWS Immersion Days Instructor \& Technical Evangelist} % Job title
+{Amazon Web Services (AWS)} % Organization
+{Lausanne, Switzerland} % Location
+{January 2023 - Present} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Monthly Delivery:} Design and deliver full-day AWS Immersion Days combining theoretical instruction with hands-on workshops for enterprise customers}
+\item {\textbf{AI/ML Curriculum:} Specialize in AI/ML enablements: Amazon SageMaker, Amazon Bedrock, Agentic AI, Generative AI patterns, and Machine Learning fundamentals}
+\item {\textbf{Cloud Migration \& Modernization:} Deliver workshops on application modernization, migration strategies, and Well-Architected Framework reviews}
+\item {\textbf{Audience:} Enterprise architects, developers, and engineering leaders across 8 EMEA countries (banking, insurance, healthcare, manufacturing sectors)}
+\item {\textbf{Thought Leadership:} 2 AWS Twitch live technical broadcasts, 3 public conference talks, 4 summit presentations on cloud architecture and AI/ML (2023--2024)}
+\item {\textbf{Published Material:} Authored Firebase-to-AWS Migration Guide adopted by 100+ Solution Architects globally as a training and reference resource}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Part-Time Professional Trainer} % Job title
+{PLB Consultant (Training Center)} % Organization
+{Paris, France (remote delivery)} % Location
+{2021 - 2024} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Role:} Part-time trainer delivering intensive professional courses (2--5 day format) to corporate engineering teams across France}
+\item {\textbf{Courses Delivered:} Groovy programming, RabbitMQ (messaging architecture), Quarkus (cloud-native Java), JUnit 5 (testing), Gradle (build systems), jBPM (business process management)}
+\item {\textbf{Pedagogy:} Combined theoretical foundations with hands-on labs, real-world case studies, and progressive exercises building to production-ready implementations}
+\item {\textbf{Audience:} Professional software developers and architects from French enterprises seeking upskilling on modern backend and integration technologies}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{DevOps Coach \& Engineering Mentor} % Job title
+{SoftAtHome / TOCEA / LzLabs} % Organization
+{France \& Switzerland} % Location
+{2011 - 2022} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{SoftAtHome:} DevOps coaching for 80-person engineering team (60 developers + 20 QA); modernized software factory, build pipeline, and established test-automation practices}
+\item {\textbf{LzLabs:} Architecture mentoring for 60-developer organization; conducted regular knowledge-transfer sessions on mainframe modernization patterns}
+\item {\textbf{TOCEA/Metrixware:} Established architecture review boards, engineer mentoring programs, and technical-decision documentation processes across 35-person organization}
+\end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	SUBJECT-MATTER EXPERTISE
+%-------------------------------------------------------------------------------
+\cvsection{Subject-Matter Expertise}
+
+\begin{cvskills}
+\cvskill
+{Artificial Intelligence \& ML} % Category
+{Amazon Bedrock, Amazon SageMaker, Agentic AI, Generative AI, DeepLearning4j (NLP), ML Operations, GenAI application design} % Skills
+
+\cvskill
+{Business Analytics \& Data} % Category
+{Elasticsearch, MongoDB, PostgreSQL, Redis, KPI dashboards, DevOps metrics, TCO analysis tools, data-driven decision making} % Skills
+
+\cvskill
+{Information Systems} % Category
+{Enterprise architecture, ERP migration, legacy modernization, integration patterns, banking middleware, event-driven systems} % Skills
+
+\cvskill
+{Cloud Computing} % Category
+{AWS (6 certifications incl. SA Pro \& DevOps Pro), GCP (Professional DevOps Engineer), multi-cloud strategy, serverless, IoT} % Skills
+
+\cvskill
+{Software Engineering} % Category
+{Java/Spring Boot, Quarkus, Groovy, Python, TypeScript, Vue.js, Node.js; DDD, hexagonal architecture, microservices} % Skills
+
+\cvskill
+{Teaching \& Communication} % Category
+{Workshop design, hands-on labs, technical writing, live broadcasting (Twitch), conference speaking, bilingual (FR/EN)} % Skills
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%	INDUSTRY EXPERIENCE (Condensed — Framed for Academic Relevance)
+%-------------------------------------------------------------------------------
+\clearpage
+\cvsection{Industry Experience — Real-World Case Studies for the Classroom}
+
+\begin{cventries}
+
+%---------------------------------------------------------
+\cventry
+{Specialist Solution Architect – Migration \& Modernization} % Job title
+{Amazon Web Services (AWS)} % Organization
+{Lausanne, Switzerland} % Location
+{January 2023 - Present} % Date(s)
+{
+\begin{cvitems}
+\item {Pre-sales architect for EMEA portfolio: designed cloud migration strategies for enterprise customers (\$1M+ ARR each), GCP-to-AWS multi-cloud transitions, IoT edge architectures}
+\item {\textbf{Teaching-relevant case:} Built GenAI-powered Well-Architected lens generator using Amazon Bedrock and Claude — exemplifies applied AI in enterprise governance}
+\item {\textbf{Teaching-relevant case:} Engineered sub-second latency satellite data processing platform (Lambda, Kinesis, DynamoDB) — demonstrates real-time analytics at scale}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Product Owner / Solution Architect} % Job title
+{LzLabs GmbH (Mainframe Modernization ISV)} % Organization
+{Zurich, Switzerland} % Location
+{September 2021 - December 2022} % Date(s)
+{
+\begin{cvitems}
+\item {Led architectural evolution of 3 mainframe modernization products; owned technical roadmap for banking customers}
+\item {\textbf{Teaching-relevant case:} Build vs. buy decision for COBOL parser technology — textbook case of strategic technology assessment}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Technical Leader / Solution Architect} % Job title
+{Keyteo (Assura), SALT SA, Mobilière} % Organization
+{Switzerland} % Location
+{September 2019 - September 2021} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Assura:} ERP migration from AS400 to Adcubum Syrius — zero-downtime, 100-person program; a case study in IS transformation and change management}
+\item {\textbf{SALT:} Payment system modernization (6 interconnected systems) — illustrates integration patterns and legacy debt management}
+\item {\textbf{Mobilière:} Pragmatic modernization under deadline pressure — decision framework between rewrite vs. refactor vs. lift-and-shift}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Chief Technology Officer} % Job title
+{FAVEEO SA (AI/News Technology Startup)} % Organization
+{Lausanne, Switzerland} % Location
+{August 2018 - August 2019} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Teaching-relevant case:} Built AI-powered news prediction platform processing 10K+ articles/day using DeepLearning4j NLP — applied machine learning in production}
+\item {Event-driven architecture (RabbitMQ), full-stack delivery (Java/Spring, Vue.js, MongoDB, Elasticsearch), AWS cloud-native deployment}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Software Quality Manager / Solution Architect} % Job title
+{Azqore SA / Crédit Agricole (Private Banking)} % Organization
+{Lausanne, Switzerland} % Location
+{December 2017 - August 2018} % Date(s)
+{
+\begin{cvitems}
+\item {\textbf{Teaching-relevant case:} Integration between mainframe (COBOL) and digital ecosystem in regulated banking — illustrates IS governance and compliance (GDPR)}
+\item {Designed monitoring architecture using Dynatrace and ManageEngine; defined SLIs, SLOs, and alerting thresholds}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Stakeholder \& CTO} % Job title
+{METRIXWARE/TOCEA (Software Modernization)} % Organization
+{Rennes, Paris, Montreal} % Location
+{June 2014 - December 2016} % Date(s)
+{
+\begin{cvitems}
+\item {CTO for 35-person organization; managed 4 product lines, 50+ enterprise customers (banks, insurances, government agencies)}
+\item {\textbf{Teaching-relevant case:} Built DevOps KPI dashboard product from concept to market — covers business analytics, metrics design, and product management}
+\item {Performed architecture assessments for AXA, French government ministries, Canadian insurance — applied IS audit methodology}
+\end{cvitems}
+}
+
+%---------------------------------------------------------
+\cventry
+{Co-founder \& CTO} % Job title
+{TOCEA / Echoes Labs} % Organization
+{Rennes, Quebec} % Location
+{March 2011 - June 2014} % Date(s)
+{
+\begin{cvitems}
+\item {Co-founded software company from 0 to 20 employees; achieved profitability in 18 months; won innovation awards}
+\item {\textbf{Teaching-relevant case:} Code quality analysis platform competing with SonarQube — demonstrates software engineering principles, static analysis, and entrepreneurship}
+\end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	RESEARCH & INNOVATION
+%-------------------------------------------------------------------------------
+\cvsection{Research \& Innovation}
+
+\begin{cventries}
+%---------------------------------------------------------
+\cventry
+{Research Engineer — SERENITEC Project} % Job title
+{INRIA/IRISA (French National Research Institute)} % Organization
+{Rennes, France} % Location
+{September 2007 - September 2010} % Date(s)
+{
+\begin{cvitems}
+\item {Main developer of novel static analysis technology for detecting quality, reliability, and security issues in web applications}
+\item {Led 4-person research team (2 PhD students, 2 engineers); developed C/C++ and Java code analysis tools}
+\item {Research at the intersection of program analysis, software quality, and application security — directly applicable to teaching software engineering foundations}
+\end{cvitems}
+}
+\end{cventries}
+
+\vspace{2mm}
+\begin{cvhonors}
+\cvhonor
+{Finalist} % Award
+{French Ministry of Industry Innovation Award (Créadev)} % Event
+{Paris, France} % Location
+{2013} % Date
+
+\cvhonor
+{Finalist} % Award
+{French Ministry of Industry Innovation Award (Emergence)} % Event
+{Paris, France} % Location
+{2012} % Date
+
+\cvhonor
+{Laureate} % Award
+{Phar Fund for Innovation} % Event
+{Rennes, France} % Location
+{2011} % Date
+\end{cvhonors}
+
+%-------------------------------------------------------------------------------
+%	EDUCATION & CERTIFICATIONS
+%-------------------------------------------------------------------------------
+\input{common/education.tex}
+
+%-------------------------------------------------------------------------------
+%	LANGUAGES & AVAILABILITY
+%-------------------------------------------------------------------------------
+\vspace{0mm}
+\cvsection{Languages \& Availability}
+
+\begin{cvskills}
+\cvskill
+{Languages} % Category
+{French (native), English (full professional proficiency)} % Skills
+
+\cvskill
+{Location} % Category
+{Based in Switzerland — available on-site in Montreux / Vaud} % Skills
+
+\cvskill
+{Availability} % Category
+{Immediate — open to part-time or full-time teaching positions} % Skills
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+\end{document}

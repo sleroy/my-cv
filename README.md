@@ -110,6 +110,40 @@ Using the **same CV for all roles** dilutes your positioning. These 3 variants s
 
 ---
 
+### CV #4: Lecturer / Academic
+**File:** `cv-lecturer-academic.pdf`
+
+**Target Roles:**
+- Lecturer in Business Analytics, AI & Information Systems
+- University/Business School Instructor
+- Part-time Academic
+- Corporate Training Lead
+
+**Who Reads It:**
+- Academic hiring committees
+- Deans and Department Heads
+- HR at business schools
+- Training institute directors
+
+**Focus:**
+- ✅ Teaching and training experience (PLB Consultant, AWS Immersion Days)
+- ✅ Subject-matter expertise in AI/ML, Business Analytics, Information Systems
+- ✅ Research foundation (INRIA/IRISA)
+- ✅ Industry credibility with real-world case studies
+- ✅ Conference speaking and thought leadership
+- ✅ 9 cloud certifications demonstrating continuous learning
+
+**Language:**
+- Academic yet practical
+- Emphasizes pedagogy and knowledge transfer
+- Bridges industry and academia
+- Shows real-world cases applicable to teaching
+- Demonstrates communication skills
+
+**Length:** 3 pages
+
+---
+
 ## 🚀 Quick Start
 
 ### Build All 3 CVs
